@@ -25,7 +25,7 @@ A Python project that allows users to roll 1, 2, or 3 dice.
 2. Open the project in VS Code.
 3. Run:
 
-python 2nd-project.py
+python-multi-dice-rolling-simulator.py
 
 ## Author
 Himanshu Bhatt
